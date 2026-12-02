@@ -11,12 +11,6 @@
 [![GitHub Downloads](https://img.shields.io/github/downloads/rizuku-v2/MidtransPay-For-Prestashop/total?style=flat-square&color=d97706&label=Downloads)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-334155?style=flat-square)](LICENSE)
 
-<br />
-
-Modul *payment gateway* **Midtrans Snap** *open-source* edisi komunitas yang dibangun ulang secara menyeluruh untuk **PrestaShop 8.x** — dilengkapi **GitHub 1-Click OTA Updater**, **Transaction Ledger**, **Full & Partial Refund Back Office**, **Customer Resume Payment**, dan **Audit Keamanan 10 Putaran**.
-
-<br />
-
 <!-- Direct Download & Action Buttons -->
 [![Download PS 8.x](https://img.shields.io/badge/DOWNLOAD%20PS%208.x-v2.1.6%20(.zip)-059669?style=for-the-badge&logo=prestashop&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/download/v2.1.6/midtranspay-ps8.0.0-8.x-v2.1.6.zip)
 [![Download PS 1.7.x](https://img.shields.io/badge/DOWNLOAD%20PS%201.7.x-v1.0.0%20(.zip)-334155?style=for-the-badge&logo=prestashop&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/download/v1.0.0/midtranspay-ps1.7.0.0-1.7.8.11-v1.0.0.zip)
