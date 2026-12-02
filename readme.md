@@ -1,271 +1,295 @@
-# MidtransPay for PrestaShop (Community Edition)
+<div align="center">
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Base Version](https://img.shields.io/badge/Base-veritrans%2FSNAP--Prestashop%20v2.8.1-orange.svg)](https://github.com/veritrans/SNAP-Prestashop)
-[![PrestaShop](https://img.shields.io/badge/PrestaShop-1.6%20%7C%201.7%20%7C%208.x%20%7C%209.x-df0067.svg)](https://www.prestashop-project.org/)
-[![Midtrans](https://img.shields.io/badge/Midtrans-Snap%20API-002855.svg)](https://midtrans.com/)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/pulls)
+# Midtrans Pay for PrestaShop
+### **PS Midtrans Community Edition** — Modern, Hardened & OTA-Ready Midtrans Snap Gateway
 
-**MidtransPay for PrestaShop (Community Edition)** adalah modul *payment gateway* **Midtrans Snap** berbasis *open-source* yang dikembangkan dan dipelihara oleh komunitas. Modul ini memungkinkan toko online PrestaShop menerima pembayaran melalui berbagai kanal lokal Indonesia maupun internasional secara gratis, transparan, dan terus diperbarui mengikuti perkembangan PrestaShop.
+[![GitHub Release](https://img.shields.io/github/v/release/rizuku-v2/MidtransPay-For-Prestashop?style=flat-square&color=0284c7&label=Latest%20Release)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/latest)
+[![PrestaShop 8.x](https://img.shields.io/badge/PrestaShop-8.0.0%20--%208.x%20(Stable)-059669?style=flat-square)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/tag/v2.1.6)
+[![PrestaShop 1.7.x](https://img.shields.io/badge/PrestaShop-1.7.x%20(Legacy)-475569?style=flat-square)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/tag/v1.0.0)
+[![PHP Support](https://img.shields.io/badge/PHP-7.2.5%20--%208.4-0f172a?style=flat-square)](https://www.php.net/)
+[![Midtrans Access Keys](https://img.shields.io/badge/Midtrans-Access%20Keys%20Oct%202026-0d9488?style=flat-square)](https://docs.midtrans.com/)
+[![GitHub Downloads](https://img.shields.io/github/downloads/rizuku-v2/MidtransPay-For-Prestashop/total?style=flat-square&color=d97706&label=Downloads)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-334155?style=flat-square)](LICENSE)
 
----
+<br />
 
-## Daftar Isi
+Modul *payment gateway* **Midtrans Snap** *open-source* edisi komunitas yang dibangun ulang secara menyeluruh untuk **PrestaShop 8.x** — dilengkapi **GitHub 1-Click OTA Updater**, **Transaction Ledger**, **Full & Partial Refund Back Office**, **Customer Resume Payment**, dan **Audit Keamanan 10 Putaran**.
 
-1. [Apa Fungsi Modul Ini?](#apa-fungsi-modul-ini)
-2. [Latar Belakang & Tujuan Proyek](#latar-belakang--tujuan-proyek)
-3. [Matriks Kompatibilitas Versi](#matriks-kompatibilitas-versi)
-4. [Fitur Utama](#fitur-utama)
-5. [Persyaratan Sistem (Requirement)](#persyaratan-sistem-requirement)
-6. [Instalasi](#instalasi)
-7. [Konfigurasi](#konfigurasi)
-8. [Redirect atau Popup?](#redirect-atau-popup)
-9. [Mendaftarkan Payment Notification URL](#mendaftarkan-payment-notification-url)
-10. [Pengaturan Mata Uang (IDR)](#pengaturan-mata-uang-idr)
-11. [Cara Kerja & Siklus Pesanan](#cara-kerja--siklus-pesanan)
-12. [Uji Coba (Sandbox) Sebelum Go-Live](#uji-coba-sandbox-sebelum-go-live)
-13. [Uninstall](#uninstall)
-14. [Pertanyaan Umum & Kendala (Troubleshooting)](#pertanyaan-umum--kendala-troubleshooting)
-15. [Changelog](#changelog)
-16. [Kontribusi & Komunitas](#kontribusi--komunitas)
-17. [Disclaimer & Atribusi](#disclaimer--atribusi)
-18. [Lisensi](#lisensi)
+<br />
 
----
+<!-- Direct Download & Action Buttons -->
+[![Download PS 8.x](https://img.shields.io/badge/DOWNLOAD%20PS%208.x-v2.1.6%20(.zip)-059669?style=for-the-badge&logo=prestashop&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/download/v2.1.6/midtranspay-ps8.0.0-8.x-v2.1.6.zip)
+[![Download PS 1.7.x](https://img.shields.io/badge/DOWNLOAD%20PS%201.7.x-v1.0.0%20(.zip)-334155?style=for-the-badge&logo=prestashop&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/download/v1.0.0/midtranspay-ps1.7.0.0-1.7.8.11-v1.0.0.zip)
+[![All Releases & Changelog](https://img.shields.io/badge/ALL%20RELEASES%20%26-CHANGELOG-0284c7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases)
 
-## Apa Fungsi Modul Ini?
+[![Report Bug](https://img.shields.io/badge/Report%20Bug-GitHub%20Issues-be123c?style=flat-square&logo=github&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/issues)
+[![Discussions](https://img.shields.io/badge/Community-Discussions-0d9488?style=flat-square&logo=github&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/discussions)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-10b981?style=flat-square)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/pulls)
+[![Maintainer](https://img.shields.io/badge/Maintainer-RizukiDesz-0f172a?style=flat-square)](https://www.rizuku.my.id/)
 
-Modul ini menambahkan opsi pembayaran **Midtrans Snap** pada halaman checkout PrestaShop. Saat dipilih, pelanggan dapat menyelesaikan pembayaran menggunakan seluruh metode yang diaktifkan pada akun Midtrans merchant, meliputi:
+<br />
 
-- **Transfer Bank / Virtual Account:** BCA, BNI, BRI, Mandiri, Permata, CIMB Niaga, dan jaringan ATM Bersama/Prima/Alto.
-- **E-Wallet:** GoPay, ShopeePay, Dana, dan dompet digital lain yang didukung Midtrans.
-- **QRIS:** Pembayaran instan melalui pemindaian kode QR dari aplikasi perbankan maupun e-wallet.
-- **Kartu Kredit / Debit:** Visa, Mastercard, JCB, dan Amex (mendukung 3DS).
-- **Gerai Retail & Lainnya:** Indomaret, Alfamart, Akulaku, Kredivo, serta metode lain sesuai pengaturan di Midtrans Dashboard.
+[Kompatibilitas](#-matriks-kompatibilitas--unduhan) &bull;
+[Fitur Unggulan](#-fitur-unggulan-track-ps-8x) &bull;
+[Arsitektur](#-arsitektur--siklus-transaksi) &bull;
+[Instalasi & OTA](#-instalasi--upgrade-ota) &bull;
+[Access Keys 2026](#-konfigurasi-midtrans-access-keys-oct-2026) &bull;
+[Sandbox](#-panduan-uji-coba-sandbox) &bull;
+[Troubleshooting](#-troubleshooting--faq) &bull;
+[Changelog](#-changelog--riwayat-rilis)
+
+</div>
 
 ---
 
-## Latar Belakang & Tujuan Proyek
+## Kenapa Edisi Komunitas Ini Dibangun?
 
-Modul resmi Midtrans ([veritrans/SNAP-Prestashop](https://github.com/veritrans/SNAP-Prestashop) v2.8.1) berhenti dikembangkan dengan dukungan mentok di **PrestaShop 1.6 dan 1.7 (*Tested up to v1.7*, PHP 5.4+)** dan belum mendapatkan pembaruan resmi selama bertahun-tahun.
+Modul resmi Midtrans ([`veritrans/SNAP-Prestashop`](https://github.com/veritrans/SNAP-Prestashop) v2.8.1) berhenti dikembangkan di **PrestaShop 1.6 / 1.7 (PHP 5.4–7.4)** dan tidak kompatibel dengan arsitektur PrestaShop 8+, PHP 8.1–8.4, Smarty 4, maupun pembaruan **Midtrans Access Keys (28 Oktober 2026)**.
 
-Proyek komunitas ini dimulai dari basis *open-source* tersebut (MIT License) untuk menjawab empat kebutuhan nyata:
-1. **Media Pembelajaran Kampus:** Banyak mata kuliah *E-Commerce* di perguruan tinggi menggunakan PrestaShop baik secara lokal (`localhost`) maupun *online*.
-2. **Dukungan UMKM & Startup Lokal:** Menyediakan modul pembayaran Midtrans gratis, aman, dan dapat diaudit kodenya tanpa biaya lisensi.
-3. **Kesinambungan Lintas Versi:** Menjembatani celah kompatibilitas dari PrestaShop 1.6/1.7 menuju **PrestaShop 8.x** dan **PrestaShop 9.x** (termasuk PHP 8.1–8.5 dan tema Hummingbird).
-4. **Pengembangan Terbuka:** Memungkinkan siapa pun melaporkan bug, mengusulkan fitur, dan berkontribusi langsung melalui GitHub Issues, Discussions, dan Pull Requests.
+**Midtrans Pay Community Edition** hadir dari basis MIT tersebut dengan fokus penuh **mematangkan ekosistem PrestaShop 8.x terlebih dahulu** hingga benar-benar stabil di produksi — gratis, transparan, bebas tracker pihak ketiga, dan bisa diaudit sepenuhnya oleh developer, UMKM, maupun kebutuhan akademis.
 
 ---
 
-## Matriks Kompatibilitas Versi
+## Matriks Kompatibilitas & Unduhan
 
-Pengguna dapat memilih rilis modul (`.zip`) di halaman **[Releases](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases)** sesuai dengan versi PrestaShop yang digunakan:
+Pilih paket `.zip` sesuai versi PrestaShop yang digunakan. Seluruh rilis menggunakan slug asli **`midtranspay`** dan mendukung pembaruan aman tanpa menghapus API Key.
 
-| Track / Branch | Versi PrestaShop | Versi PHP | Engine & Tema | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **Base (Initial Release)** | 1.6.x – 1.7.x | PHP 5.4 – 7.4 | Smarty 3 (Classic / Default-Bootstrap) | **Tersedia (Basis v2.8.1)** |
-| **`v1.7-legacy`** | 1.7.6 – 1.7.8.11 | PHP 7.1.3 – 7.4 | Smarty 3.1.x (Classic) | Direncanakan |
-| **`v8-stable`** | 8.0.x – 8.2.9 | PHP 7.2.5 – 8.3 | Symfony 4.4, Smarty 4 (Classic) | Direncanakan |
-| **`v9-next`** | 9.0.x – 9.2.1+ | PHP 8.1 – 8.5 | Symfony 6.4, Smarty 4, Twig, Hummingbird 2.x | Direncanakan |
+| Track | Versi Rilis | PrestaShop Didukung | Versi PHP | Engine & Catatan | Status | Unduhan Langsung |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: |
+| **PS 8.x *(Utama)*** | **`v2.1.6`** | **`8.0.0 – 8.99.99`** *(diaudit terhadap core `8.2.7`, `8.2.8`, `8.2.9`; siap `8.2.10+`)* | **`7.2.5 – 8.3`** *(siap PHP 8.4)* | Symfony 4.4, Smarty 4, OTA Updater, Ledger DB, Partial/Full Refund | **Active · Production Ready** | [**Download `v2.1.6`**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/download/v2.1.6/midtranspay-ps8.0.0-8.x-v2.1.6.zip) |
+| **PS 1.7.x *(Legacy)*** | **`v1.0.0`** | `1.7.0.0 – 1.7.8.11` | `7.1.3 – 7.4` | Smarty 3.1.x (Classic Theme) | **Legacy Maintenance** | [**Download `v1.0.0`**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/download/v1.0.0/midtranspay-ps1.7.0.0-1.7.8.11-v1.0.0.zip) |
+| **PS 9.x *(Next)*** | `v3.0.0` | `9.0.x – 9.2.x+` | `8.1 – 8.5` | Symfony 6.4, Twig, Hummingbird 2.x | *On Hold (Fokus PS 8.x)* | [Lihat Releases](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases) |
 
-> **Catatan:** Modul versi lawas (basis 1.6/1.7) tidak dapat langsung dijalankan di PrestaShop 8.x maupun 9.x karena perubahan besar pada PHP 8+, penghapusan *hook* & *method* lawas, serta struktur tema baru. Gunakan rilis yang sesuai dengan versi PrestaShop Anda.
-
----
-
-## Fitur Utama
-
-- **Mode Sandbox & Production:** Uji coba transaksi secara penuh menggunakan kredensial Sandbox sebelum beralih ke Production.
-- **Mode Tampilan Redirect & Popup (Snap):** Pilih antara membawa pelanggan ke halaman pembayaran Midtrans (*Redirect*) atau menampilkan *overlay popup* langsung di halaman checkout toko (*Popup*).
-- **Verifikasi Notifikasi (Webhook):** Menerima notifikasi pembayaran secara instan dari server Midtrans untuk memperbarui status pesanan secara otomatis (khususnya Virtual Account dan Gerai Retail).
-- **Verifikasi Keamanan & Nominal *(Roadmap Community Build)*:** Validasi `signature_key` SHA-512, pencegahan pembayaran ganda (*idempotency*), serta pengecekan ulang status via API agar tetap berjalan lancar di lingkungan lokal (`localhost`).
-- **Tampilan Checkout Modern *(Roadmap Community Build)*:** Aset logo transparan adaptif dan tampilan pilihan pembayaran yang rapi di tema *Classic* maupun *Hummingbird*.
-- **Safe Upgrade *(Roadmap Community Build)*:** Pembaruan modul tidak menghapus konfigurasi *Server Key* dan *Client Key* yang sudah tersimpan.
+> **Aturan Semantic Versioning (SemVer):**
+> - **PATCH (`v2.1.x`):** Perbaikan bug, *security hardening*, dan kompatibilitas tanpa *breaking change*.
+> - **MINOR (`v2.2.0`):** Penambahan fitur baru yang tetap *backward-compatible* pada track PrestaShop 8.x.
+> - **MAJOR (`v3.0.0`):** Migrasi arsitektur penuh khusus track PrestaShop 9.x.
 
 ---
 
-## Persyaratan Sistem (Requirement)
+## Fitur Unggulan (Track PS 8.x)
 
-Pastikan seluruh persyaratan berikut telah terpenuhi sebelum melakukan instalasi:
+### 1. Kanal Pembayaran Lengkap via Midtrans Snap
+Mendukung seluruh metode pembayaran aktif di akun Midtrans merchant:
+- **QRIS:** Pembayaran instan QRIS (GoPay, ShopeePay, DANA, OVO, Mobile Banking).
+- **Virtual Account & Bank Transfer:** BCA VA, Mandiri Bill Payment (`echannel`), BNI VA, BRI VA, Permata VA, CIMB, dan jaringan ATM Bersama/Prima/Alto *(termasuk opsi tombol VA terpisah)*.
+- **E-Wallet & PayLater:** GoPay, ShopeePay, DANA, Kredivo, Akulaku.
+- **Kartu Kredit / Debit:** Visa, Mastercard, JCB, Amex dengan 3D Secure (3DS), Save Card, Cicilan Online/Offline, MIGS Acquiring, dan Promo BIN.
+- **Gerai Retail:** Indomaret & Alfamart.
 
-| Kebutuhan | Keterangan |
+### 2. GitHub Releases 1-Click OTA Updater & Changelog Viewer
+- **Deteksi Rilis Otomatis (Track-Aware):** Terhubung langsung ke GitHub Releases dengan filter khusus track `v2.x` (tidak pernah salah menarik ZIP milik PS 1.7 atau PS 9) dan cache global 12 jam.
+- **View Changelog Sebelum Update:** Baca catatan rilis Markdown lengkap (heading, daftar, tabel, blok kode) langsung di dalam modal Back Office sebelum menekan **Install**.
+- **Update 1-Klik Aman:** Mengunduh ZIP lewat loop redirect HTTPS manual ramah `open_basedir`, batas anti *ZIP bomb* (`500` entri / `15 MB`), validasi `config.xml` (`LIBXML_NONET`), *pre-flight* `assertTargetWritable()`, *MySQL advisory lock*, eksekusi skrip `upgrade/` otomatis, serta auto-clear **Smarty + CCC (`Media::clearCache()`) + Hook + OPcache** — seluruh API Key tetap utuh.
+
+### 3. Back Office Power Tools & Manajemen Pesanan Native PS 8
+- **Kartu Transaksi di Detail Pesanan (`displayAdminOrderMain` + `actionAdminControllerSetMedia`):**
+  - Menampilkan Midtrans Order ID, kanal bayar, Transaction ID, nomor VA / Biller Code, status FDS, waktu settlement/kedaluwarsa, serta subtotal refund.
+  - **4 Aksi Langsung ke Midtrans Core API:** **Sync Status from Midtrans**, **Approve Challenge (FDS)**, **Expire / Cancel Pending**, dan **Full / Partial Refund Modal** (validasi nominal bulat IDR + alasan kustom).
+- **Dashboard Konfigurasi Modern:**
+  - **Readiness Checklist** 4 kartu (*Signature Secret Key*, *Server Key*, *Client Key / Snap UI*, *IDR Currency*).
+  - Tabel **Recent Midtrans Transactions** (8 transaksi terakhir dengan tautan langsung ke detail pesanan).
+  - Strip **Runtime Diagnostics** (`PHP`, `cURL TLS 1.2+`, `ZipArchive`, `Ledger DB`), **Test API Connection**, **Repair IDR Currency**, dan tombol **Clear Caches** 1-klik.
+  - Modal konfirmasi & notifikasi *toast* bergaya **SweetAlert2** (100% *self-contained* tanpa CDN eksternal) serta proteksi anti-autofill browser pada field kunci API.
+
+### 4. Pengalaman Belanja & *Customer Resume Payment*
+- **Checkout Step 4 Bersih & Informatif:** Menampilkan atribusi resmi Midtrans (*GoTo Financial*), chip kanal pembayaran, dan badge **Sandbox Mode** di pojok kanan bawah (otomatis tersembunyi bersih pada mode **Production**).
+- **Salin Kode VA / Pembayaran Instan (`Copy Code`):** Tersedia di layar *Snap Pending*, halaman *Order Confirmation* (`displayPaymentReturn`), *Order Detail* pelanggan login, dan *Guest Tracking* (`displayOrderDetail`).
+- **Lanjutkan Pembayaran (*Resume Payment* & *Reopen Window*):** Pembeli login maupun tamu dapat membuka kembali sesi pembayaran Snap bertanda tangan **HMAC-SHA256** atau mengecek status pembayaran langsung tanpa perlu membuat pesanan ganda.
+
+### 5. Arsitektur Keamanan & Hardening Produksi
+- **Dedicated Transaction Ledger (`ps_midtranspay_transaction`):** Menyimpan `midtrans_order_id`, `snap_token`, `redirect_url`, VA/Biller Code, `gross_amount` awal (*immutable* terhadap perubahan kurs), dan `refunded_amount` — kebal perubahan `MT_ORDER_ID_PREFIX`.
+- **Anti Race-Condition & DbCache Poisoning:** Menggunakan *MySQL advisory lock* terpadu per-pesanan dengan namespace database (`ord_<id>`) dan `$use_cache = false` di seluruh query baca/lock.
+- **Zero-Trust Validation:** Verifikasi SHA-512 webhook (*timing-safe*), batas payload 64 KB (HTTP 413), validasi ulang via Midtrans Status API, proteksi *array-injection* (`getScalarParam`) & *JSON type-confusion*, 5/5 titik cURL terkunci HTTPS + TLS 1.2+ + `FOLLOWLOCATION = false`, serta dukungan **Maintenance Mode** & **Geolocation** pada endpoint webhook.
+- **Siap Skala Besar:** Mendukung penuh **Multishop**, **Split-Order** (multi-kurir/multi-gudang), **Virtual Cart** (100% produk digital), dan `OrderCreationLock` PrestaShop 8.2.9+.
+
+---
+
+## Arsitektur & Siklus Transaksi
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Customer as Pembeli (Login / Tamu)
+    participant PS as PrestaShop 8 (midtranspay)
+    participant DB as MySQL Ledger & GET_LOCK
+    participant MT as Midtrans Snap & Core API v2
+
+    Customer->>PS: Checkout Step 4 -> Pilih Midtrans (POST + CSRF mt_token)
+    PS->>PS: validateOrder() -> Status: Awaiting Midtrans payment
+    PS->>MT: POST /snap/v1/transactions (TLS 1.2+, Sanitized Payload)
+    MT-->>PS: snap_token & redirect_url
+    PS->>DB: Simpan transaksi ke ps_midtranspay_transaction
+    PS-->>Customer: Buka Snap Popup (snappay) atau Redirect ke Midtrans
+
+    Customer->>MT: Bayar via QRIS / VA / E-Wallet / Kartu
+    par Server-to-Server Webhook
+        MT->>PS: POST /module/midtranspay/notification (SHA-512)
+        PS->>PS: Verifikasi signature_key & ambil status dari Core API v2
+        PS->>DB: SELECT GET_LOCK('mt_<db>_ord_<id>', 8)
+        PS->>DB: Update ledger + OrderHistory + OrderPayment (Split-Order & Multishop safe)
+        PS->>DB: SELECT RELEASE_LOCK(...)
+        PS-->>MT: HTTP 200 OK
+    and Browser Return
+        MT-->>Customer: Redirect ke /module/midtranspay/success (HMAC ret_sig)
+        Customer->>PS: Sinkronisasi status (dalam lock yang sama)
+        PS-->>Customer: Order Confirmation / Order Detail / Guest Result
+    end
+```
+
+---
+
+## Persyaratan Sistem
+
+| Komponen | Spesifikasi Minimum (Track PS 8.x) |
 | :--- | :--- |
-| **PrestaShop** | Sesuai matriks versi di atas (Rilis awal: 1.6.x – 1.7.x; Build komunitas selanjutnya: 8.x – 9.x). |
-| **Versi PHP** | Mengikuti syarat versi PrestaShop yang digunakan + ekstensi `cURL`, `JSON`, `OpenSSL`, dan `mbstring` aktif. |
-| **Protokol HTTPS** | **Wajib HTTPS** untuk lingkungan *Production* dan penerimaan *Webhook* Midtrans. Untuk praktikum di `localhost` (Laragon/XAMPP), dapat menggunakan HTTP dengan mode Sandbox. |
-| **Akun Midtrans** | Daftar gratis di [midtrans.com](https://midtrans.com/). Akun baru langsung mendapatkan akses **Sandbox**; untuk **Production** diperlukan verifikasi dokumen bisnis oleh Midtrans. |
-| **Server Key & Client Key** | Diperoleh dari **Midtrans Dashboard** → **Settings** → **Access Keys**. |
-| **Mata Uang** | **IDR (Rupiah)** aktif di PrestaShop. |
-
-> **Penting:** Lingkungan **Sandbox** dan **Production** memiliki pasangan *Server Key* dan *Client Key* yang **berbeda**. Pastikan kunci yang dimasukkan selalu cocok dengan mode yang dipilih.
+| **PrestaShop** | `8.0.0` – `8.99.99` *(direkomendasikan `8.2.8` / `8.2.9+`)* |
+| **PHP** | `7.2.5` – `8.3.x` *(siap PHP 8.4)* |
+| **Ekstensi PHP Wajib** | `curl` (TLS 1.2+), `json`, `openssl`, `mbstring`, `zip` *(untuk OTA)*, `simplexml` *(untuk verifikasi OTA)* |
+| **Protokol** | **HTTPS Wajib** untuk Production & penerimaan Webhook; `localhost` HTTP didukung penuh untuk mode Sandbox |
+| **Akun Midtrans** | Daftar gratis di [midtrans.com](https://midtrans.com/) (akses Sandbox langsung aktif) |
+| **Mata Uang** | **IDR (Rupiah)** aktif *(atau fallback kurs konversi `MT_KURS` untuk toko non-IDR)* |
 
 ---
 
-## Instalasi
+## Instalasi & Upgrade OTA
 
-### 1. Dari Back Office PrestaShop (Disarankan)
-1. Unduh file `.zip` modul sesuai versi PrestaShop Anda dari halaman [Releases](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases).
-2. Masuk ke **Back Office PrestaShop** → **Modules** → **Module Manager**.
-3. Klik tombol **Upload a module**, lalu pilih file `midtranspay.zip`.
-4. Setelah proses unggah selesai, cari modul **MidtransPay** di daftar modul dan pastikan statusnya aktif (*Enabled*).
-5. Klik **Configure** untuk mulai melakukan pengaturan.
+### Opsi 1 — Instalasi Baru lewat Back Office (Direkomendasikan)
+1. Unduh file **`midtranspay-ps8.0.0-8.x-v2.1.6.zip`** melalui tombol [**Download PS 8.x**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/download/v2.1.6/midtranspay-ps8.0.0-8.x-v2.1.6.zip) di atas.
+2. *(Khusus pengguna modul resmi lawas `v2.8.1`)* Uninstall versi `2.8.1` terlebih dahulu agar hook lama bersih.
+3. Masuk ke **Back Office PrestaShop 8** → **Modules** → **Module Manager** → **Upload a module**.
+4. Unggah file `.zip`, lalu klik **Configure**.
 
-### 2. Dari Command Line / CLI (PrestaShop 1.7.x / 8.x / 9.x)
+### Opsi 2 — Upgrade 1-Klik lewat GitHub OTA (Khusus Pengguna `v2.0.0+`)
+1. Buka **Back Office PrestaShop 8** → **Konfigurasi Midtrans Pay**.
+2. Pada kartu **GitHub OTA Updates**, klik **Check Updates**.
+3. Klik **View Changelog** untuk meninjau daftar perubahan langsung dari GitHub Releases.
+4. Klik **Install v2.x.x Now** lalu konfirmasi — seluruh file, skema database, hook, Smarty, CCC (`Media::clearCache()`), dan OPcache diperbarui otomatis **tanpa menghapus API Key**.
+
+### Opsi 3 — Instalasi via CLI
 ```bash
-# Ekstrak file ZIP ke direktori modules PrestaShop
-unzip midtranspay.zip -d /path/to/prestashop/modules/
-
-# Instal modul melalui konsol PrestaShop
+unzip midtranspay-ps8.0.0-8.x-v2.1.6.zip -d /path/to/prestashop/modules/
 php bin/console prestashop:module install midtranspay
-
-# Bersihkan cache
 php bin/console cache:clear
 ```
 
 ---
 
-## Konfigurasi
+## Konfigurasi Midtrans Access Keys (Oct 2026)
 
-Buka **Back Office** → **Modules** → **Module Manager** → cari **MidtransPay** → klik **Configure**.
+Modul ini sudah mengikuti pembaruan arsitektur kredensial **Midtrans Access Keys (28 Oktober 2026)**.
 
-| Field / Pengaturan | Wajib | Keterangan |
+1. Masuk ke **[Midtrans Dashboard](https://dashboard.midtrans.com/)** dan pastikan sakelar **Sandbox / Production** di pojok kiri atas sudah sesuai.
+2. Buka **Settings** → **Access Keys** → **General Credentials** → **Payment**.
+3. Salin dan masukkan kredensial berikut ke halaman **Configure Midtrans Pay**:
+
+| Pengaturan | Wajib | Sumber & Keterangan |
 | :--- | :---: | :--- |
-| **Environment / Mode** | Ya | Pilih **Sandbox** saat tahap uji coba/praktikum, atau **Production** saat toko sudah siap menerima transaksi nyata. |
-| **Server Key** | Ya | Salin dari **Midtrans Dashboard** → **Settings** → **Access Keys**. Digunakan di sisi server untuk membuat token Snap dan memverifikasi transaksi. |
-| **Client Key** | Ya *(untuk Popup)* | Salin dari halaman yang sama dengan *Server Key*. Digunakan pada skrip `snap.js` di sisi browser saat memakai mode Popup. |
-| **Display Mode** | Tidak | Pilih **Popup** (Snap tampil sebagai *overlay* di halaman checkout) atau **Redirect** (pelanggan diarahkan ke halaman Midtrans). |
-| **Payment Notification URL** | Disarankan *(Online)* | URL endpoint notifikasi (misal: `https://domainanda.com/module/midtranspay/notification`). Salin URL ini ke Midtrans Dashboard. |
-| **Finish / Unfinish / Error Redirect URL** | Disarankan | URL pengalihan setelah pelanggan menyelesaikan, menunda, atau membatalkan pembayaran di halaman Midtrans. |
+| **Environment** | Ya | `Sandbox` untuk pengujian/lokal, `Production` untuk toko live. |
+| **Signature Secret Key** | Ya | Wajib untuk verifikasi **SHA-512** webhook notifikasi Midtrans. |
+| **Client Key** | Ya *(Popup)* | Format `Mid-client-...` (atau legacy `SB-Mid-client-...`). Wajib untuk mode **Snap Popup**. |
+| **Server Key** | Ya | Klik **"Generate server key"** dengan izin **`Snap Checkout: Write`** dan **`Core API: Read/Write`**, lalu segera salin *(hanya ditampilkan sekali oleh Midtrans)*. |
+| **Order ID Prefix** | Opsional | Contoh: `PS8-` atau `TOKO1-` untuk mencegah bentrok `order_id` antar toko yang berbagi 1 akun Sandbox. |
+| **Snap Display Mode** | Tidak | **Popup** *(overlay di halaman toko)* atau **Redirect** *(halaman pembayaran Midtrans)*. |
+| **Order Status Mapping** | Ya | Petakan status **Success**, **Pending / Challenge**, dan **Failure / Expired** (pastikan *Success* berbeda dari *Pending* dan *Failure*). |
 
-Klik **Save** setelah seluruh pengaturan diisi.
+4. Klik **Save Settings**, lalu tekan **Test API Connection** di bagian atas dashboard untuk memastikan autentikasi TLS 1.2+ ke Midtrans berhasil.
+5. Jika kartu indikator **IDR Currency** bertanda *Needs Repair*, klik tombol **Repair IDR Currency** sekali.
 
----
+### Daftarkan Webhook & Callback URLs
+Salin URL yang tampil pada panel **Midtrans Dashboard Callback Endpoints** di konfigurasi modul, lalu tempelkan ke Midtrans Dashboard (**Settings → Payment / Configuration**):
+- **Payment Notification URL:** `https://domainanda.com/module/midtranspay/notification`
+- **Finish Redirect URL:** `https://domainanda.com/module/midtranspay/success`
+- **Error Redirect URL:** `https://domainanda.com/module/midtranspay/failure`
 
-## Redirect atau Popup?
-
-- **Popup (Snap Overlay):** Jendela pembayaran Midtrans muncul langsung di atas halaman checkout toko Anda. Memberikan pengalaman belanja yang lebih menyatu tanpa meninggalkan situs, namun membutuhkan **Client Key** yang valid.
-- **Redirect (Hosted Page):** Pelanggan diarahkan sementara ke halaman pembayaran aman milik Midtrans, lalu dikembalikan ke toko setelah proses selesai. Lebih sederhana dan memiliki tingkat kompatibilitas tertinggi pada tema kustom atau browser tertentu.
-
-> Metode pembayaran yang tampil (VA, E-Wallet, QRIS, Kartu, dll.) sepenuhnya sama di kedua mode dan diatur langsung dari **Midtrans Dashboard**.
-
----
-
-## Mendaftarkan Payment Notification URL
-
-Agar PrestaShop menerima pembaruan status pembayaran secara otomatis (terutama untuk pembayaran tertunda seperti Virtual Account dan Gerai Retail):
-
-1. Salin **Payment Notification URL** dari halaman konfigurasi modul MidtransPay.
-2. Masuk ke **Midtrans Dashboard** (pastikan sakelar *Sandbox/Production* di pojok kiri atas sesuai).
-3. Buka menu **Settings** → **Configuration**.
-4. Tempel URL tersebut pada kolom **Payment Notification URL**, lalu klik **Update**.
-5. *(Opsional)* Isi juga **Finish Redirect URL**, **Unfinish Redirect URL**, dan **Error Redirect URL** pada menu **Settings** → **Snap Preferences** / **Payment**.
-
-> **Catatan untuk `localhost`:** Server Midtrans tidak dapat mengirim *webhook* ke alamat lokal (`http://localhost/...`). Jika ingin menguji *webhook* di komputer lokal, gunakan *tunneling* seperti **ngrok** atau **Cloudflare Tunnel**, atau manfaatkan fitur pengecekan status manual/otomatis via API pada build komunitas.
+> **Catatan `localhost`:** Server Midtrans tidak dapat mengirim webhook ke alamat lokal. Untuk menguji webhook di Laragon/XAMPP, gunakan *tunneling* (**Cloudflare Tunnel** atau **ngrok**), atau cukup gunakan tombol **Check Payment Status** / **Sync Status from Midtrans** yang langsung menarik status via API.
 
 ---
 
-## Pengaturan Mata Uang (IDR)
+## Panduan Uji Coba (Sandbox)
 
-Midtrans hanya memproses transaksi dalam mata uang **Rupiah (IDR)**.
-1. Pastikan mata uang **IDR** telah terpasang dan aktif di **International** → **Localization** → **Currencies**.
-2. Buka **Payment** → **Preferences** di Back Office PrestaShop.
-3. Pada bagian **Currency restrictions**, pastikan kotak centang **IDR** aktif untuk modul **MidtransPay**, lalu simpan.
-
----
-
-## Cara Kerja & Siklus Pesanan
-
-1. Di halaman checkout, pelanggan memilih **Pay with Midtrans** dan menekan tombol pemesanan.
-2. Modul membuat permintaan token transaksi ke API Midtrans Snap.
-3. Jendela pembayaran (*Popup* atau *Redirect*) terbuka dan pelanggan memilih metode pembayaran yang diinginkan.
-4. Setelah pembayaran diproses:
-   - **Pembayaran Berhasil (`capture` / `settlement`):** Status pesanan di PrestaShop berubah menjadi **Payment accepted** (Pembayaran diterima) dan siap diproses.
-   - **Pembayaran Menunggu (`pending`):** Contohnya saat pelanggan baru mendapatkan nomor Virtual Account atau kode bayar minimarket. Status pesanan tercatat sebagai *Awaiting Midtrans payment* dan akan otomatis diperbarui setelah dana masuk melalui *Notification URL*.
-   - **Pembayaran Gagal / Dibatalkan / Kedaluwarsa (`deny` / `cancel` / `expire`):** Status pesanan diperbarui menjadi dibatalkan/gagal sesuai respons Midtrans.
+1. Atur **Environment** ke **Sandbox** dan simpan kredensial Sandbox Anda.
+2. Lakukan checkout produk uji di Front Office dan pilih **Online Payment via Midtrans**.
+3. Selesaikan pembayaran menggunakan **[Midtrans Payment Simulator](https://simulator.sandbox.midtrans.com/)**:
+   - **Virtual Account (BCA/BNI/BRI/Mandiri/Permata):** Salin kode VA dari popup Snap atau halaman Detail Pesanan, lalu masukkan ke menu *Virtual Account* di Simulator.
+   - **QRIS Sandbox:** Klik tombol **Download QRIS** pada popup Snap lalu **upload file gambar PNG** tersebut ke menu *QRIS* di Simulator *(lebih stabil dibanding menyalin URL gambar `merchants-app.sbx.midtrans.com`)*, dan gunakan nominal percobaan di bawah **Rp 500.000** agar tidak terkena batas saldo simulasi Sandbox.
+4. Uji panel **Back Office Order Detail** (**Penjualan → Pesanan → Detail**): coba klik **Sync Status from Midtrans**, **Expire Pending**, atau modal **Full / Partial Refund**.
+5. Sebelum *Go-Live*: ubah ke **Production**, masukkan Access Keys Production, daftarkan ulang *Notification URL* di Dashboard Production, dan klik **Test API Connection**.
 
 ---
 
-## Uji Coba (Sandbox) Sebelum Go-Live
+## Troubleshooting & FAQ
 
-1. Pastikan mode modul diatur ke **Sandbox** dan diisi dengan **Sandbox Server Key** & **Sandbox Client Key**.
-2. Lakukan pemesanan produk percobaan di toko PrestaShop Anda dan pilih metode **Midtrans**.
-3. Selesaikan simulasi pembayaran menggunakan **[Midtrans Payment Simulator](https://simulator.sandbox.midtrans.com/)** (mendukung simulasi Virtual Account, QRIS, GoPay, Kartu Kredit uji coba, dll.).
-4. Periksa menu **Orders** di Back Office PrestaShop dan pastikan pesanan tercatat dengan nominal serta status yang sesuai.
-5. Jika seluruh skenario berjalan lancar:
-   - Ubah mode modul ke **Production**.
-   - Ganti *Server Key* dan *Client Key* dengan kunci **Production**.
-   - Daftarkan kembali **Payment Notification URL** pada dashboard **Production** Midtrans (pengaturan Sandbox dan Production terpisah).
+<details>
+<summary><strong>1. Pilihan Midtrans tidak muncul di Step 4 Checkout</strong></summary>
 
----
+- Pastikan modul aktif (*Enabled*) serta **Server Key** (dan **Client Key** jika memakai Popup) sudah tersimpan.
+- Pastikan mata uang **IDR** aktif dan dicentang untuk `midtranspay` — atau klik tombol **Repair IDR Currency** di halaman konfigurasi modul.
+- Pastikan total keranjang lebih besar dari `0`.
+</details>
 
-## Uninstall
+<details>
+<summary><strong>2. QRIS di Midtrans Payment Simulator muncul <code>Transaction is unsuccessful.</code></strong></summary>
 
-### Dari Back Office
-Buka **Modules** → **Module Manager** → cari **MidtransPay** → klik panah bawah di sebelah tombol Configure → pilih **Uninstall**.
+- Pastikan Anda menggunakan tombol **Download QRIS** dari popup Snap lalu **upload file PNG** ke Simulator (jangan *Copy image address* karena domain baru `merchants-app.sbx.midtrans.com` sering ditolak kolom URL Simulator).
+- Gunakan nominal transaksi percobaan yang wajar (mis. `< Rp 500.000`) karena simulasi GoPay/QRIS Sandbox memiliki batas maksimal nominal uji.
+</details>
 
-### Dari Command Line (CLI)
-```bash
-php bin/console prestashop:module uninstall midtranspay
-php bin/console cache:clear
-```
+<details>
+<summary><strong>3. Error <code>Cannot rename ...\var\cache\prod\translations\cat*.tmp</code> di Windows / Laragon</strong></summary>
 
----
+- Ini bukan bug modul, melainkan konflik *file-locking* Windows NTFS + Windows Defender saat Symfony menyusun ulang katalog terjemahan.
+- **Solusi permanen:** Hentikan Laragon → hapus folder `var/cache/prod` → tambahkan folder `var/cache` ke **Windows Security Exclusions** → nyalakan ulang Laragon dan tunggu loading Back Office selesai penuh satu kali.
+</details>
 
-## Pertanyaan Umum & Kendala (Troubleshooting)
+<details>
+<summary><strong>4. Pembeli sudah membayar VA, tetapi status pesanan di toko lokal belum berubah</strong></summary>
 
-**1. Pilihan "Midtrans" tidak muncul di halaman checkout**
-- Pastikan modul dalam status aktif (*Enabled*).
-- Pastikan *Server Key* (dan *Client Key* untuk Popup) sudah diisi dan disimpan.
-- Pastikan pelanggan berbelanja dalam mata uang **IDR** dan IDR sudah dicentang di **Payment** → **Preferences** → **Currency restrictions**.
-- Pastikan total keranjang lebih dari `0`.
+- Webhook Midtrans hanya bisa menjangkau domain publik **HTTPS**. Di `localhost`, klik tombol **Check Payment Status** di halaman *Order Detail* pelanggan atau tombol **Sync Status from Midtrans** di Detail Pesanan Back Office.
+- Di server produksi, cek riwayat webhook pada **Midtrans Dashboard → Settings → Notification History** dan pastikan **Signature Secret Key** cocok.
+</details>
 
-**2. Muncul error saat memulai pembayaran / gagal membuat Snap Token**
-- Periksa kembali apakah **Server Key** cocok dengan mode (**Sandbox** vs **Production**).
-- Pastikan tidak ada spasi berlebih di awal atau akhir saat menyalin kunci API.
-- Cek log kesalahan di **Advanced Parameters** → **Logs** pada Back Office PrestaShop.
+<details>
+<summary><strong>5. Tampilan Checkout CSS lama nyangkut setelah update manual / CCC aktif</strong></summary>
 
-**3. Pembeli sudah membayar, tetapi status pesanan belum berubah**
-- Untuk Virtual Account / transfer bank, pastikan **Payment Notification URL** sudah didaftarkan di Midtrans Dashboard dan toko Anda dapat diakses secara publik melalui **HTTPS** (bukan `localhost`).
-- Periksa riwayat pengiriman *webhook* di **Midtrans Dashboard** → **Settings** → **Notification History** untuk melihat kode respons HTTP dari server Anda.
+- Mulai `v2.0.2+`, OTA update dan skrip `upgrade/` sudah otomatis menjalankan `Media::clearCache()` (CCC) dan menambahkan query `?v=<filemtime>` pada `midtrans_front.css`. Jika perlu membersihkan paksa kapan saja, cukup klik tombol **Clear Caches** 1-klik di hero banner konfigurasi modul.
+</details>
 
-**4. Jendela Popup Snap tidak terbuka**
-- Pastikan **Client Key** sudah diisi dengan benar sesuai mode aktif.
-- Buka *Developer Tools* (F12) di browser → tab *Console* untuk memastikan skrip `snap.js` tidak diblokir oleh *AdBlocker* atau *Content Security Policy (CSP)*.
-- Sebagai alternatif cepat, ubah *Display Mode* ke **Redirect**.
+<details>
+<summary><strong>6. Cara melakukan Full Refund atau Partial Refund</strong></summary>
 
-**5. Bagaimana cara melakukan Refund?**
-- Saat ini proses *refund* dilakukan langsung melalui **Midtrans Dashboard**, kemudian perbarui status pesanan di Back Office PrestaShop secara manual. *(Integrasi tombol refund langsung dari Back Office masuk dalam rencana pengembangan komunitas).*
+- Buka **Penjualan → Pesanan → Detail Pesanan** di Back Office PrestaShop 8.
+- Pada kartu **Midtrans Pay**, klik tombol **Refund via Midtrans**, pilih **Full Refund** atau **Partial Refund** (masukkan angka bulat IDR + alasan opsional), lalu konfirmasi.
+- *Catatan:* Metode yang mendukung direct refund via API Midtrans mengikuti kebijakan kanal Midtrans (Credit Card, GoPay, ShopeePay, QRIS, DANA, Kredivo, Akulaku).
+</details>
 
 ---
 
-## Changelog
+## Changelog & Riwayat Rilis
 
-### `v2.8.1-base` (Rilis Awal Repositori Komunitas)
-- **Baseline:** Inisialisasi repositori komunitas menggunakan kode sumber resmi terakhir dari `veritrans/SNAP-Prestashop` v2.8.1 (MIT License).
-- **Kompatibilitas Baseline:** PrestaShop 1.6.x – 1.7.x (PHP 5.4+).
-- **Dokumentasi:** Penambahan dokumentasi lengkap komunitas (`README.md`) dan atribusi lisensi (`LICENSE`).
+Seluruh riwayat pembaruan lengkap per versi — mulai dari rilis awal hingga patch hardening terbaru — tersedia langsung pada halaman **GitHub Releases** (dan juga dapat dilihat langsung dari dalam Back Office melalui tombol **View Changelog**):
 
-> *Catatan: Pembaruan Build 1 untuk dukungan PrestaShop 8.x, 9.x, perbaikan keamanan, dan pembaruan UI akan dicatat pada rilis berikutnya.*
+| Tautan Cepat | Keterangan |
+| :--- | :--- |
+| [**Latest Release (`v2.1.6`)**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/latest) | Rilis stabil terbaru PrestaShop 8.x beserta catatan lengkap & aset `.zip` |
+| [**Semua Rilis & Changelog Lengkap**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases) | Arsip lengkap seluruh changelog track `v2.x` (PS 8.x) dan `v1.x` (PS 1.7.x) |
+| [**File `CHANGELOG.md` di Dalam Paket**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/tag/v2.1.6) | Ringkasan kumulatif perubahan yang ikut dibundel di dalam modul |
 
 ---
 
 ## Kontribusi & Komunitas
 
-Proyek ini dikelola secara terbuka untuk seluruh mahasiswa, developer, dan pelaku UMKM pengguna PrestaShop.
+Kontribusi sangat terbuka untuk developer, mahasiswa, maupun pelaku UMKM pengguna PrestaShop:
 
-- **Laporkan Bug / Kendala:** Buka [GitHub Issues](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/issues) dengan menyertakan versi PrestaShop, versi PHP, versi modul, langkah reproduksi, serta pesan error/tangkapan layar.
-- **Diskusi & Usulan Fitur:** Gunakan tab [GitHub Discussions](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/discussions).
-- **Kontribusi Kode:** *Fork* repositori ini, buat *branch* baru (`git checkout -b feat/nama-fitur`), lalu ajukan *Pull Request*.
-
----
-
-## Disclaimer & Atribusi
-
-- **Ketergantungan Layanan Pihak Ketiga:** Modul ini bergantung pada layanan *payment gateway* pihak ketiga, yaitu **Midtrans**. Pemrosesan pembayaran, biaya transaksi, pencairan dana, dan ketersediaan layanan sepenuhnya dikendalikan oleh Midtrans.
-- **Non-Afiliasi:** Proyek komunitas ini **tidak berafiliasi secara resmi** dengan PT Midtrans maupun PrestaShop SA. Seluruh nama merek dan logo merupakan milik masing-masing pemegang hak cipta.
-- **Atribusi:** Diadaptasi dan dikembangkan lebih lanjut dari basis kode *open-source* [veritrans/SNAP-Prestashop](https://github.com/veritrans/SNAP-Prestashop) di bawah lisensi MIT.
+- **Laporkan Bug:** Buka [GitHub Issues](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/issues) dengan menyertakan versi PrestaShop, versi PHP, versi modul, langkah reproduksi, dan log/tangkapan layar.
+- **Diskusi & Ide Fitur:** Sampaikan di [GitHub Discussions](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/discussions).
+- **Pull Request:** *Fork* repositori → buat branch (`git checkout -b feat/nama-fitur`) → ajukan [Pull Request](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/pulls).
 
 ---
 
-## Lisensi
+## Disclaimer, Atribusi & Lisensi
 
-Proyek ini dilisensikan di bawah **MIT License**. Silakan lihat file [LICENSE](LICENSE) untuk informasi selengkapnya.
+- **Maintainer & Community Lead:** Dikembangkan dan dipelihara oleh **[RizukiDesz](https://www.rizuku.my.id/)** bersama **PS Midtrans Community**.
+- **Atribusi Kode Sumber:** Diadaptasi dan dikembangkan lebih lanjut dari fondasi *open-source* [`veritrans/SNAP-Prestashop`](https://github.com/veritrans/SNAP-Prestashop) di bawah **MIT License**.
+- **Non-Afiliasi:** Proyek komunitas ini tidak berafiliasi secara resmi dengan PT Midtrans (GoTo Financial) maupun PrestaShop SA. Seluruh merek dagang dan logo merupakan hak milik pemegang masing-masing.
+- **Lisensi:** Dirilis di bawah [**MIT License**](LICENSE) — bebas digunakan untuk proyek personal, akademis, maupun komersial.
