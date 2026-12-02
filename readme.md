@@ -25,7 +25,6 @@ Modul *payment gateway* **Midtrans Snap** *open-source* edisi komunitas yang dib
 [![Report Bug](https://img.shields.io/badge/Report%20Bug-GitHub%20Issues-be123c?style=flat-square&logo=github&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/issues)
 [![Discussions](https://img.shields.io/badge/Community-Discussions-0d9488?style=flat-square&logo=github&logoColor=white)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/discussions)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-10b981?style=flat-square)](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/pulls)
-[![Maintainer](https://img.shields.io/badge/Maintainer-RizukiDesz-0f172a?style=flat-square)](https://www.rizuku.my.id/)
 
 <br />
 
@@ -36,7 +35,8 @@ Modul *payment gateway* **Midtrans Snap** *open-source* edisi komunitas yang dib
 [Access Keys 2026](#-konfigurasi-midtrans-access-keys-oct-2026) &bull;
 [Sandbox](#-panduan-uji-coba-sandbox) &bull;
 [Troubleshooting](#-troubleshooting--faq) &bull;
-[Changelog](#-changelog--riwayat-rilis)
+[Changelog](#-changelog--riwayat-rilis) &bull;
+[Tim & Kontributor](#-tim-maintainer--kontributor)
 
 </div>
 
@@ -274,6 +274,22 @@ Seluruh riwayat pembaruan lengkap per versi — mulai dari rilis awal hingga pat
 | [**Latest Release (`v2.1.6`)**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/latest) | Rilis stabil terbaru PrestaShop 8.x beserta catatan lengkap & aset `.zip` |
 | [**Semua Rilis & Changelog Lengkap**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases) | Arsip lengkap seluruh changelog track `v2.x` (PS 8.x) dan `v1.x` (PS 1.7.x) |
 | [**File `CHANGELOG.md` di Dalam Paket**](https://github.com/rizuku-v2/MidtransPay-For-Prestashop/releases/tag/v2.1.6) | Ringkasan kumulatif perubahan yang ikut dibundel di dalam modul |
+
+---
+
+## Tim Maintainer & Kontributor
+
+Proyek ini dikembangkan dan dipelihara bersama oleh tim **PS Midtrans Community**:
+
+<div align="center">
+
+| [<img src="https://github.com/rizuku-v2.png?size=84" width="76" style="border-radius:50%;" alt="rizuku-v2"/><br /><sub><b>RizukiDesz</b><br /></sub>](https://github.com/rizuku-v2) | [<img src="https://github.com/ISALL27.png?size=84" width="76" style="border-radius:50%;" alt="ISALL27"/><br /><sub><b>ISALL27</b><br /></sub>](https://github.com/ISALL27) | [<img src="https://github.com/sautss.png?size=84" width="76" style="border-radius:50%;" alt="sautss"/><br /><sub><b>sautss</b><br /></sub>](https://github.com/sautss) | [<img src="https://github.com/xxmobaanalogmlxx.png?size=84" width="76" style="border-radius:50%;" alt="xxmobaanalogmlxx"/><br /><sub><b>xxmobaanalogmlxx</b><br /></sub>](https://github.com/xxmobaanalogmlxx) | <img src="https://github.com/identicons/zayyandgp.png" width="76" style="border-radius:50%;" alt="Zayyan"/><br /><sub><b>Zayyan D. G. P.</b><br /></sub> |
+| :---: | :---: | :---: | :---: | :---: |
+| **Lead Maintainer** | **Maintainer / Contributor** | **Maintainer / Contributor** | **Maintainer / Contributor** | **Contributor** |
+
+</div>
+
+> **Catatan:** Avatar dan tautan profil GitHub otomatis tersinkronisasi dari GitHub. Untuk kontributor yang masih menunggu aktivasi akun/undangan GitHub, alamat email pribadi sengaja tidak ditampilkan demi privasi publik.
 
 ---
 
