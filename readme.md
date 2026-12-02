@@ -305,7 +305,7 @@ Kontribusi sangat terbuka untuk developer, mahasiswa, maupun pelaku UMKM penggun
 
 ## Disclaimer, Atribusi & Lisensi
 
-- **Maintainer & Community Lead:** Dikembangkan dan dipelihara oleh **[RizukiDesz](https://www.rizuku.my.id/)** bersama **PS Midtrans Community**.
+- **Maintainer & Community Lead:** Dikembangkan dan dipelihara oleh **PS Midtrans Community**.
 - **Atribusi Kode Sumber:** Diadaptasi dan dikembangkan lebih lanjut dari fondasi *open-source* [`veritrans/SNAP-Prestashop`](https://github.com/veritrans/SNAP-Prestashop) di bawah **MIT License**.
 - **Non-Afiliasi:** Proyek komunitas ini tidak berafiliasi secara resmi dengan PT Midtrans (GoTo Financial) maupun PrestaShop SA. Seluruh merek dagang dan logo merupakan hak milik pemegang masing-masing.
 - **Lisensi:** Dirilis di bawah [**MIT License**](LICENSE) — bebas digunakan untuk proyek personal, akademis, maupun komersial.
